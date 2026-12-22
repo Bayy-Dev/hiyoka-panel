@@ -1,0 +1,27 @@
+.checkbox_input {
+    @apply w-5 h-5 border border-ink bg-white text-blue-500;
+    border-radius: 6px;
+
+    &:focus, &:active {
+        @apply ring-2 ring-blue-500 ring-offset-2 ring-offset-white;
+    }
+
+    &.indeterminate:checked {
+        @apply text-blue-500 border border-ink;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='white'%3E%3Cpath fill-rule='evenodd' d='M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z' clip-rule='evenodd' /%3E%3C/svg%3E");
+    }
+}
+
+.text_input {
+    @apply transition-all duration-100;
+    @apply w-full bg-white text-ink rounded px-4 py-2 outline-none border border-ink;
+
+    &:focus, &:active {
+        @apply border-ink;
+        box-shadow: 3px 3px 0 #2a62f5;
+    }
+
+    &.loose {
+        @apply px-6 py-3;
+    }
+}

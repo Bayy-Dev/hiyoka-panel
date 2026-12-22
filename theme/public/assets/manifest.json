@@ -1,0 +1,78 @@
+{
+  "118.e5ddee42.js": {
+    "src": "/assets/118.e5ddee42.js",
+    "integrity": "sha384-UVuHWVBbLV8SOvHP3z/6ylTrB9rneSk8Yfy16Z6W5+xU72yoF7XVkvNOwyExy47v"
+  },
+  "147.e3137dc2.js": {
+    "src": "/assets/147.e3137dc2.js",
+    "integrity": "sha384-e2oYtsouBxn+LB14ttrB0zixHj3G7X3D9BbxarzEMzZADgGGGdVwJGbGFvAEdPk4"
+  },
+  "24.b6d60616.js": {
+    "src": "/assets/24.b6d60616.js",
+    "integrity": "sha384-ZnLFnaM8N2sjXBd93+1sj5EslWHoPDACNBr3qsm9vdEjv/gk/bsMCXrYcLwzc1Uv"
+  },
+  "451.eb9e05d2.js": {
+    "src": "/assets/451.eb9e05d2.js",
+    "integrity": "sha384-Q8yZ8Lgo2jYLbJGeaH6/9X/B1AodzXBynHSCdvuNozklqa6pct/SkluiH1K+Hvah"
+  },
+  "478.285e5c3a.js": {
+    "src": "/assets/478.285e5c3a.js",
+    "integrity": "sha384-Xr58QJdwWqotTrfjHv2y2C0pwkjWymQwGWYFGqushkFxvStO+XxTOnmRFK2WyNBN"
+  },
+  "552.1e918928.js": {
+    "src": "/assets/552.1e918928.js",
+    "integrity": "sha384-Qvpv+uChRGD5OhkDOcPQpfL1ITeMASgn+TCKh3r6flqcIIpVP9Anmgdrabp5F9Sz"
+  },
+  "568.c985a99a.js": {
+    "src": "/assets/568.c985a99a.js",
+    "integrity": "sha384-Vk553PAE4BcIyBteuO54aJwttZhG1bMENFi93BBH03wl6fR8tKoozjFdJdugwUT9"
+  },
+  "799.4830b71c.js": {
+    "src": "/assets/799.4830b71c.js",
+    "integrity": "sha384-VFJ4Ri7kpq5kKHTCBLYDSs96ScGjLWHGvqhqjG1Be5fSWbb1vCGx1aES0z7CxnjI"
+  },
+  "921.c3710a41.js": {
+    "src": "/assets/921.c3710a41.js",
+    "integrity": "sha384-/sKVQjXLiH2UKEMxwNjk2uSL8NPQR1QK3zbsZppTVuzNplqgSpAs2a9RRpl1QqBg"
+  },
+  "925.05715866.js": {
+    "src": "/assets/925.05715866.js",
+    "integrity": "sha384-RFPXQCOBHMkNi1rJFOGMHT3LUwWKZElHMrVsXUz2+XtetfuJ17fi5lNJ5IdllVPe"
+  },
+  "931.b2dcd851.js": {
+    "src": "/assets/931.b2dcd851.js",
+    "integrity": "sha384-cUmIUFDwLgvMD3T2fdDGD58q8yl1FgeVX7eOcwW3heTuToaOiNnnzSB6O5xrA2PF"
+  },
+  "972.36bf4c96.js": {
+    "src": "/assets/972.36bf4c96.js",
+    "integrity": "sha384-FBTScUXSAA4W0RbmCxV0VKCJwbFafpHvd17Wo4DyY9wXQsAthFl+l89CtH3HGxi7"
+  },
+  "987.2c9d615a.js": {
+    "src": "/assets/987.2c9d615a.js",
+    "integrity": "sha384-73x/r1Y/qtT3aznZzWK2FjMEUF7hWoeb37mc8i5d1Z6n2x4wDkm8JWFa5eX5Xr2t"
+  },
+  "auth.js": {
+    "src": "/assets/auth.a4ede111.js",
+    "integrity": "sha384-xSQqLOd3xNXsfnO7MHGeT3wt0/0ZWg/+bf6retoYB3QiXmgHpnaY3OyzFvcKwN4L"
+  },
+  "dashboard.js": {
+    "src": "/assets/dashboard.61ddda82.js",
+    "integrity": "sha384-lKdmIFttDAdPnf9t1irBjQ5USL7K8wfV03WenMHYGLOqta1wIzANuKJSN2xXD8Oo"
+  },
+  "main.js": {
+    "src": "/assets/bundle.bfb46126.js",
+    "integrity": "sha384-IOeWM49v24tTxGDppOwez7r0jNckoHOb7+mLsoiqENVBOixLxMMbJmKA0uJz/PrR"
+  },
+  "main.woff2": {
+    "src": "/assets/2e37ea48166da534080b.woff2",
+    "integrity": ""
+  },
+  "rubik-latin-wght-normal.woff2": {
+    "src": "/assets/2e37ea48166da534080b.woff2",
+    "integrity": ""
+  },
+  "server.js": {
+    "src": "/assets/server.caff56d2.js",
+    "integrity": "sha384-BT6YKj6nsKsvsDMWKTWwa/Y+bS/Dt2Rwxy8tAtArJOgZZVESHPDJJRT55/kbrRbq"
+  }
+}
