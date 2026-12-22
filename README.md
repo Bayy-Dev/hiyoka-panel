@@ -1,6 +1,6 @@
 # Hiyoka Panel
 
-Tema neo-brutalist yang membulat untuk [Pterodactyl Panel](https://pterodactyl.io), warna kuning dan biru. Semua halaman ikut berubah, termasuk admin.
+Theme neo-brutalist yang membulat untuk [Pterodactyl Panel](https://pterodactyl.io), warna kuning dan biru. Semua halaman ikut berubah, termasuk admin.
 
 ![Dashboard](docs/dashboard.webp)
 
@@ -14,59 +14,50 @@ Tema neo-brutalist yang membulat untuk [Pterodactyl Panel](https://pterodactyl.i
 
 - Pterodactyl Panel **1.15.3**. Versi lain otomatis ditolak installer.
 - Akses root ke VPS panel.
-- Tidak perlu Node.js, karena temanya sudah di-build.
+- Tidak perlu Node.js, karena theme-nya sudah di-build.
 
-## Pasang
+## Install
+
+Pastikan panel Pterodactyl sudah jalan, lalu jalankan satu perintah ini sebagai root:
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Bayy-Dev/hiyoka-panel/main/install.sh)
 ```
 
-Pilih **1**, isi nama panel, lalu jawab `y`. Setelah selesai, tekan **Ctrl+Shift+R** di browser.
+Nanti muncul menu:
 
-Sekalian ganti nama dan logo:
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/Bayy-Dev/hiyoka-panel/main/install.sh) install --name "Nama Panel" --logo /root/logo.png
+```
+  1) Install theme
+  2) Hapus theme (balik ke Pterodactyl awal)
+  0) Keluar
 ```
 
-Logo boleh PNG, JPG, atau WebP, dari file atau URL. Paling pas gambar kotak minimal 512 x 512. Favicon dan ikon HP dibuat otomatis dari gambar itu.
+Pilih **1**, jawab `y`, lalu tekan **Ctrl+Shift+R** di browser.
+
+- **Memperbarui theme:** jalankan perintah yang sama, pilih **1** lagi.
+- **Menghapus theme:** jalankan perintah yang sama, pilih **2**. File asli dan nama panel dikembalikan dari backup di `/var/backups/hiyoka-panel`, jadi jangan hapus folder itu selama theme masih terpasang.
 
 ## Buat bot atau skrip
 
-Tambahkan `--yes` supaya tidak ada pertanyaan. Kalau gagal, exit code-nya bukan 0.
+Tanpa menu dan tanpa pertanyaan. Kalau gagal, exit code-nya bukan 0.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Bayy-Dev/hiyoka-panel/main/install.sh | bash -s -- install --yes --name "Nama Panel"
+curl -fsSL https://raw.githubusercontent.com/Bayy-Dev/hiyoka-panel/main/install.sh | bash -s -- install --yes
 ```
 
-## Perbarui tema
-
-Jalankan perintah pasang lagi. Nama dan logo yang sudah dipakai tetap dipertahankan.
-
-## Hapus tema
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/Bayy-Dev/hiyoka-panel/main/install.sh) uninstall
-```
-
-File asli dan nama panel dikembalikan dari backup di `/var/backups/hiyoka-panel`. Jangan hapus folder itu selama tema masih terpasang.
-
-## Pilihan
+Ganti `install` dengan `uninstall` untuk menghapus theme.
 
 | Opsi | Fungsi |
 |---|---|
-| `--name "Nama"` | nama panel |
-| `--logo FILE\|URL` | logo dan favicon |
 | `--dir PATH` | folder panel, bawaannya `/var/www/pterodactyl` |
 | `--yes` | tanpa pertanyaan |
-| `--force` | tetap pasang walau file panel sudah pernah diubah |
+| `--force` | tetap install walau file panel sudah pernah diubah |
 
 ## Yang perlu diketahui
 
-- **Jangan langsung update Pterodactyl.** Update menimpa tema. Hapus temanya dulu, atau tunggu versi tema yang cocok.
-- **Tema lain, Blueprint, atau addon** bisa mengubah file yang sama. Installer akan memberi tahu dan berhenti dulu. Kalau dipaksa dengan `--force`, tampilan addon itu ketimpa.
-- Tema ini cuma mengubah tampilan dan nama panel. Server, user, dan Wings tidak disentuh.
+- **Jangan langsung update Pterodactyl.** Update menimpa theme. Hapus theme-nya dulu, atau tunggu versi theme yang cocok.
+- **Theme lain, Blueprint, atau addon** bisa mengubah file yang sama. Installer akan memberi tahu dan berhenti dulu. Kalau dipaksa dengan `--force`, tampilan addon itu ketimpa.
+- Theme ini mengubah tampilan, logo, dan nama panel jadi Hiyoka Panel. Server, user, dan Wings tidak disentuh.
 
 ## Ubah sendiri
 
