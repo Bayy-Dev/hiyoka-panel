@@ -296,7 +296,7 @@ kbd { background: var(--ink); }
     .content-header > .breadcrumb { display: inline-block; position: static; float: none; margin-top: 12px; }
 }
 @media (max-width: 767px) {
-    .skin-blue .main-header .logo { display: none; }
+    .skin-blue .main-header .logo, .skin-blue .main-header .logo:hover { display: none; }
     .fixed .content-wrapper { padding-top: 64px; }
     .skin-blue .main-sidebar { padding-top: 64px; }
     .content-header { padding: 20px 14px 4px; }
@@ -358,3 +358,7 @@ kbd { background: var(--ink); }
     .table-responsive > .table > tbody > tr > td { white-space: normal; }
     .table-responsive > .table > tbody > tr > td code { white-space: nowrap; }
 }
+
+/* ---------- overview links: wrap to a new row instead of squeezing the text ---------- */
+.hiyoka-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.hiyoka-links > .btn { flex: 1 1 205px; }

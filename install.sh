@@ -9,7 +9,7 @@
 #
 set -Eeuo pipefail
 
-THEME_VERSION="1.0.0"
+THEME_VERSION="1.0.1"
 PANEL_VERSION="1.15.3"
 REPO="Bayy-Dev/hiyoka-panel"
 REF="${HIYOKA_REF:-main}"

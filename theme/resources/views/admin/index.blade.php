@@ -35,19 +35,11 @@
         </div>
     </div>
 </div>
-<div class="row">
-    <div class="col-xs-6 col-sm-3 text-center">
-        <a href="{{ $version->getDiscord() }}"><button class="btn btn-warning" style="width:100%;"><i class="fa fa-fw fa-support"></i> Get Help <small>(via Discord)</small></button></a>
-    </div>
-    <div class="col-xs-6 col-sm-3 text-center">
-        <a href="https://pterodactyl.io"><button class="btn btn-primary" style="width:100%;"><i class="fa fa-fw fa-link"></i> Documentation</button></a>
-    </div>
-    <div class="clearfix visible-xs-block">&nbsp;</div>
-    <div class="col-xs-6 col-sm-3 text-center">
-        <a href="https://github.com/pterodactyl/panel"><button class="btn btn-primary" style="width:100%;"><i class="fa fa-fw fa-support"></i> GitHub</button></a>
-    </div>
-    <div class="col-xs-6 col-sm-3 text-center">
-        <a href="{{ $version->getDonations() }}"><button class="btn btn-success" style="width:100%;"><i class="fa fa-fw fa-money"></i> Support the Project</button></a>
-    </div>
+<div class="hiyoka-links">
+    <a class="btn btn-warning" href="{{ $version->getDiscord() }}" target="_blank" rel="noopener"><i class="fa fa-fw fa-support"></i> Get Help <small>(via Discord)</small></a>
+    <a class="btn btn-primary" href="https://pterodactyl.io" target="_blank" rel="noopener"><i class="fa fa-fw fa-link"></i> Documentation</a>
+    <a class="btn btn-primary" href="https://github.com/pterodactyl/panel" target="_blank" rel="noopener"><i class="fa fa-fw fa-github"></i> GitHub Panel</a>
+    <a class="btn btn-default" href="https://github.com/Bayy-Dev/hiyoka-panel" target="_blank" rel="noopener"><i class="fa fa-fw fa-github"></i> GitHub Theme</a>
+    <a class="btn btn-success" href="{{ $version->getDonations() }}" target="_blank" rel="noopener"><i class="fa fa-fw fa-money"></i> Support the Project</a>
 </div>
 @endsection
