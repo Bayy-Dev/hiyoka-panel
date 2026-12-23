@@ -1,0 +1,53 @@
+.stat_block {
+    @apply flex items-center border bg-white shadow-md relative;
+    @apply col-span-3 md:col-span-2 lg:col-span-6;
+    @apply px-3 py-2 md:p-3;
+
+    & > .status_bar {
+        @apply hidden;
+    }
+
+    & > .icon {
+        @apply hidden flex-shrink-0 items-center justify-center shadow-inner w-11 h-11;
+        @apply sm:flex sm:mr-3;
+
+        & > svg {
+            @apply w-5 h-5 m-auto;
+        }
+    }
+}
+
+.terminal {
+    @apply flex flex-col w-full border-2 border-gray-500 overflow-hidden bg-black;
+
+    & .overflows_container {
+        @apply w-full;
+    }
+
+    & > .container {
+        @apply p-2 sm:p-3 bg-black min-h-[16rem] flex-1 font-mono text-sm;
+
+        & #terminal {
+            @apply h-full;
+        }
+    }
+
+    & .command_icon {
+        @apply flex items-center top-0 left-0 absolute z-10 select-none h-full px-3 transition-colors duration-100;
+    }
+
+    & .command_input {
+        @apply relative bg-black px-2 text-white pl-10 pr-4 py-3 w-full font-mono text-sm;
+        @apply focus:ring-0 outline-none focus-visible:outline-none;
+        @apply border-0 border-t-2;
+        border-color: #7a7a7a;
+
+        &:focus {
+            border-color: #ffffff;
+        }
+    }
+}
+
+.chart_container {
+    @apply bg-white border shadow-md pt-2 pb-2 relative;
+}

@@ -3,4 +3,4 @@
 *.png binary
 *.ico binary
 *.woff2 binary
-theme/public/assets/** -diff linguist-generated
+themes/*/files/public/assets/** -diff linguist-generated

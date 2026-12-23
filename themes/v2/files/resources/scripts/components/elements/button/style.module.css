@@ -1,0 +1,61 @@
+.button {
+    @apply px-4 py-2 inline-flex items-center justify-center whitespace-nowrap;
+    @apply rounded border text-base font-semibold shadow text-white;
+
+    &:hover:not(:disabled) {
+        border-color: #ffffff;
+        filter: brightness(1.12);
+    }
+
+    &:active:not(:disabled) {
+        box-shadow: inset 3px 3px 0 rgba(0, 0, 0, 0.4), inset -2px -2px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.55);
+
+    /* Sizing Controls */
+    &.small {
+        @apply px-4 py-0 h-9 text-sm;
+    }
+
+    &.large {
+        @apply px-5 py-3;
+    }
+
+    &:disabled {
+        @apply cursor-not-allowed;
+        filter: brightness(0.6);
+    }
+
+    &.square {
+        @apply p-0 w-12 h-12;
+
+        &.small {
+            @apply w-9 h-9;
+        }
+    }
+}
+
+.primary {
+    background: #3d7f23 url('/hiyoka/grass.png');
+}
+
+.text,
+.primary.secondary,
+.text.secondary,
+.danger.secondary {
+    background: #707070 url('/hiyoka/stone.png');
+}
+
+.danger {
+    background: #ae2e24 url('/hiyoka/redstone.png');
+}
+
+.primary.secondary:hover:not(:disabled),
+.text:hover:not(:disabled) {
+    background: #445bab url('/hiyoka/lapis.png');
+}
+
+.danger.secondary:hover:not(:disabled) {
+    background: #ae2e24 url('/hiyoka/redstone.png');
+}
